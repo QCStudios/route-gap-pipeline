@@ -400,9 +400,9 @@
     "destination": "LIS",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-23",
-      "2026-09-25",
-      "2026-09-27"
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-06"
     ],
     "flights_found": 0
   },
@@ -411,9 +411,9 @@
     "destination": "CDG",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-23",
-      "2026-09-25",
-      "2026-09-27"
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-06"
     ],
     "flights_found": 0
   },
@@ -422,9 +422,9 @@
     "destination": "AMS",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-23",
-      "2026-09-25",
-      "2026-09-27"
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-06"
     ],
     "flights_found": 0
   },
@@ -433,9 +433,9 @@
     "destination": "DXB",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-23",
-      "2026-09-25",
-      "2026-09-27"
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-06"
     ],
     "flights_found": 0
   },
@@ -444,9 +444,9 @@
     "destination": "IST",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-23",
-      "2026-09-25",
-      "2026-09-27"
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-06"
     ],
     "flights_found": 0
   },
@@ -455,9 +455,9 @@
     "destination": "ZRH",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-23",
-      "2026-09-25",
-      "2026-09-27"
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-06"
     ],
     "flights_found": 0
   },

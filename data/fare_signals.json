@@ -466,9 +466,9 @@
     "destination": "MAD",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-30",
-      "2026-10-02",
-      "2026-10-04"
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-13"
     ],
     "flights_found": 0
   },
@@ -477,9 +477,9 @@
     "destination": "BCN",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-30",
-      "2026-10-02",
-      "2026-10-04"
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-13"
     ],
     "flights_found": 0
   },
@@ -488,9 +488,9 @@
     "destination": "MXP",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-30",
-      "2026-10-02",
-      "2026-10-04"
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-13"
     ],
     "flights_found": 0
   },
@@ -499,9 +499,9 @@
     "destination": "ATH",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-30",
-      "2026-10-02",
-      "2026-10-04"
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-13"
     ],
     "flights_found": 0
   },
@@ -510,9 +510,9 @@
     "destination": "LIS",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-30",
-      "2026-10-02",
-      "2026-10-04"
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-13"
     ],
     "flights_found": 0
   },
@@ -521,9 +521,9 @@
     "destination": "CDG",
     "direct_route_exists": null,
     "dates_checked": [
-      "2026-09-30",
-      "2026-10-02",
-      "2026-10-04"
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-13"
     ],
     "flights_found": 0
   },
